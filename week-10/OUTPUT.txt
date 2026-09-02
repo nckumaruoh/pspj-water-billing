@@ -1,0 +1,3 @@
+Invalid classroom state handled.
+Valid fixture accepted: 12
+EXCEPTION CHECK: PASS
