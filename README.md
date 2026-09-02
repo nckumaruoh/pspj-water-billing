@@ -1,22 +1,35 @@
-# Household Water Usage and Billing Monitor
+# Classroom Unit-State Simulator
 
-A PSPJ Java console application built in visible weekly increments. This repository contains the project brief, weekly targets, runnable source as it is completed, and verification evidence.
+This PSPJ Java console-learning pathway uses invented IDs, neutral labels, and bounded numeric state values through twelve visible weekly increments.
 
-## Twelve-week PSPJ execution plan
+> **Scope:** This is not a water, utility, billing, household, customer, address, pricing, consumption, payment, or operational system.
 
-1. Define problem statement, users, sample data and console output.
-2. Capture and validate inputs.
-3. Implement core decisions and calculations.
-4. Add loop-driven workflow and menu.
-5. Extract reusable methods.
-6. Store and search data using arrays.
-7. Improve modularity and test edge cases.
-8. Apply recursion where it has a meaningful role.
-9. Model domain entities with classes and objects.
-10. Handle invalid input and exceptions.
-11. Persist records to files.
-12. Use collections and streams for a final report.
+## Twelve-week PSPJ execution record
 
-## Weekly submission rule
+| Week | Java focus | Runnable evidence |
+| --- | --- | --- |
+| 01 | Console baseline | `UnitWeek01.java` and output proof |
+| 02 | Validation | `UnitWeek02.java` and output proof |
+| 03 | Decisions | `UnitWeek03.java` and output proof |
+| 04 | Loops | `UnitWeek04.java` and output proof |
+| 05 | Methods | `UnitWeek05.java` and output proof |
+| 06 | Arrays and search | `UnitWeek06.java` and output proof |
+| 07 | Edge cases | `UnitWeek07.java` and output proof |
+| 08 | Recursion | `UnitWeek08.java` and output proof |
+| 09 | Classes and objects | `UnitWeek09.java` and output proof |
+| 10 | Exceptions | `UnitWeek10.java` and output proof |
+| 11 | Files | `UnitWeek11.java`, local CSV fixture, and output proof |
+| 12 | Collections and streams | `UnitWeek12.java` and final documentation |
 
-Each week must be committed separately after compilation and a captured console-output check. Submit the GitHub commit link, source files, and a short output screenshot.
+Every week contains source, `PROCEDURE.md`, `TRACE.md`, and `OUTPUT.txt`. Review [`docs/FINAL_DOCUMENTATION.md`](docs/FINAL_DOCUMENTATION.md) for verification details.
+
+## Run a weekly increment
+
+From an individual `week-XX` folder:
+
+```powershell
+javac UnitWeekXX.java
+java UnitWeekXX
+```
+
+Compare the console result with `OUTPUT.txt` before committing the weekly milestone.
